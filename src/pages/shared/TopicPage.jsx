@@ -23,7 +23,6 @@ import {
   eligibility,
   documents,
   loanRates,
-  loanCharges,
   loanFaqs,
 } from "../../features/loans/data";
 import { branches } from "../../features/branches/data";
@@ -35,7 +34,6 @@ import {
 } from "../../features/customer-service/data";
 import {
   annualReports,
-  disclosures,
   legalContent,
 } from "../../features/financial-legal/data";
 import { TranslateTree } from "../../i18n/LanguageContext";
