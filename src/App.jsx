@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-route
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import BrandIntro from "./components/BrandIntro";
+import AppErrorBoundary from "./components/AppErrorBoundary";
 import { navigation } from "./data/navigation";
 import { LanguageProvider, useLanguage } from "./i18n/LanguageContext";
 
@@ -67,6 +68,7 @@ function AppRoutes({ introComplete }) {
           <Route path="/financial-legal/security" element={<Navigate to="/financial-legal/privacy-security" replace />} />
           <Route path="/financial-legal/terms" element={<Navigate to="/financial-legal/terms-accessibility" replace />} />
           <Route path="/financial-legal/accessibility" element={<Navigate to="/financial-legal/terms-accessibility" replace />} />
+          <Route path="/financial-legal/disclosures" element={<Navigate to="/financial-legal/annual-reports" replace />} />
           <Route path="/about/at-a-glance" element={<Navigate to="/about/story" replace />} />
           <Route path="/about/story" element={page(<OurStory />)} />
           <Route path="/about/vision-mission" element={page(<VisionMission />)} />
@@ -95,8 +97,8 @@ function AppRoutes({ introComplete }) {
           <Route path="/branches/head-office" element={<Navigate to="/branches/vikhroli" replace />} />
           <Route path="/branches/:slug" element={page(<BranchDetails />)} />
           <Route path="/news-downloads-careers/updates" element={page(<News section="updates" />)} />
-          <Route path="/news-downloads-careers/downloads" element={page(<News section="downloads" />)} />
-          <Route path="/news-downloads-careers/careers" element={page(<News section="careers" />)} />
+          <Route path="/news-downloads-careers/downloads" element={<Navigate to="/news-downloads-careers/updates" replace />} />
+          <Route path="/news-downloads-careers/careers" element={<Navigate to="/news-downloads-careers/updates" replace />} />
           <Route path="/customer-service/faqs" element={page(<CustomerService section="faqs" />)} />
           <Route path="/customer-service/enquiry" element={page(<CustomerService section="enquiry" />)} />
           <Route path="/customer-service/grievance" element={page(<CustomerService section="grievance" />)} />
@@ -125,14 +127,16 @@ export default function App() {
   const handleIntroComplete = useCallback(() => setIntroComplete(true), []);
 
   return (
-    <LanguageProvider>
-      <BrowserRouter>
-        <ScrollToTop />
-        <BrandIntro onComplete={handleIntroComplete} />
-        <Header />
-        <AppRoutes introComplete={introComplete} />
-        <Footer />
-      </BrowserRouter>
-    </LanguageProvider>
+    <AppErrorBoundary>
+      <LanguageProvider>
+        <BrowserRouter>
+          <ScrollToTop />
+          <BrandIntro onComplete={handleIntroComplete} />
+          <Header />
+          <AppRoutes introComplete={introComplete} />
+          <Footer />
+        </BrowserRouter>
+      </LanguageProvider>
+    </AppErrorBoundary>
   );
 }

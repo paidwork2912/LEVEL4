@@ -440,8 +440,6 @@ export default function News({ section = "overview" }) {
         <section className="news-hub news-overview-hub">
           <div className="news-overview-grid">
             <Link to="/news-downloads-careers/updates"><span><Newspaper size={21}/></span><div><small>{newsItems.length} sample items</small><h2>News &amp; updates</h2><p>Society notices, scheme information, holidays and community events.</p></div><ArrowRight size={17}/></Link>
-            <Link to="/news-downloads-careers/downloads"><span><FileText size={21}/></span><div><small>{downloads.length} sample documents</small><h2>Downloads</h2><p>Browse sample circulars, forms and policy documents.</p></div><ArrowRight size={17}/></Link>
-            <Link to="/news-downloads-careers/careers"><span><BriefcaseBusiness size={21}/></span><div><small>{vacancies.length} preview roles</small><h2>Careers</h2><p>Explore sample vacancies and recruitment information.</p></div><ArrowRight size={17}/></Link>
           </div>
         </section>
         ) : <section className="news-hub">

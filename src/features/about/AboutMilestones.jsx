@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, CalendarDays, HeartHandshake, Landmark, MapPinned, MoveUpRight, UsersRound } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, CalendarDays, HeartHandshake, Landmark, MapPinned, MoveUpRight, UsersRound } from "lucide-react";
 import { Link } from "react-router-dom";
 import { TranslateTree } from "../../i18n/LanguageContext";
 import "./AboutMilestones.css";
@@ -24,6 +24,16 @@ const milestones = [
   },
   {
     number: "03",
+    date: "2023–24",
+    value: "State-level recognition",
+    label: "Recognised as an ideal urban cooperative credit society",
+    detail: "The society received the State-Level Ideal Urban Cooperative Credit Society award for 2023–24. The award was presented by Member of Parliament Rahul Shewale to chairperson Ranjana Bajirao Patil and other representatives.",
+    image: "/award-2023-2024.png",
+    icon: Award,
+    type: "award",
+  },
+  {
+    number: "04",
     date: "Today",
     value: "11 branches",
     label: "Local access across the service area",
@@ -32,7 +42,7 @@ const milestones = [
     type: "network",
   },
   {
-    number: "04",
+    number: "05",
     date: "Our continuing purpose",
     value: "Member first",
     label: "Cooperation at the heart of every step",
@@ -74,7 +84,8 @@ export default function AboutMilestones() {
                   <div className="milestones-date"><span>{item.number}</span><strong>{item.date}</strong></div>
                   <span className="milestones-node" aria-hidden="true"><Icon size={16}/></span>
                   <div className="milestones-card">
-                    <div className="milestones-card-top"><span>{item.number} / 04</span><Icon size={17}/></div>
+                    <div className="milestones-card-top"><span>{item.number} / {String(milestones.length).padStart(2, "0")}</span><Icon size={17}/></div>
+                    {item.image && <figure className="milestones-award-photo"><img src={item.image} alt="Award ceremony recognising the society as a State-Level Ideal Urban Cooperative Credit Society for 2023–24" loading="lazy" onError={(event) => { event.currentTarget.style.display = "none"; }}/><span><Award size={17}/> State award · 2023–24</span></figure>}
                     <strong className="milestones-value">{item.value}</strong>
                     <h3>{item.label}</h3>
                     <p>{item.detail}</p>

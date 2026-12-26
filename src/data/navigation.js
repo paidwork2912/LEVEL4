@@ -32,7 +32,6 @@ export const navigation = [
       { label: "Loan products", path: "/loans/products" },
       { label: "EMI calculator", path: "/loans/emi-calculator" },
       { label: "Eligibility & documents", path: "/loans/eligibility-documents" },
-      { label: "Rates & charges", path: "/loans/rates-charges" },
     ],
   },
   {
@@ -40,7 +39,6 @@ export const navigation = [
     path: "/branches",
     children: [
       { label: "Branch directory", path: "/branches/directory" },
-      { label: "Head office · Vikhroli", path: "/branches/vikhroli" },
       ...branches.map((branch) => ({
         label: branch.name,
         path: `/branches/${branchSlug(branch)}`,
@@ -52,8 +50,6 @@ export const navigation = [
     path: "/news-downloads-careers",
     children: [
       { label: "News & updates", path: "/news-downloads-careers/updates" },
-      { label: "Downloads", path: "/news-downloads-careers/downloads" },
-      { label: "Careers", path: "/news-downloads-careers/careers" },
     ],
   },
   {
@@ -70,7 +66,6 @@ export const navigation = [
     path: "/financial-legal",
     children: [
       { label: "Annual reports", path: "/financial-legal/annual-reports" },
-      { label: "Financial disclosures", path: "/financial-legal/disclosures" },
       {
         label: "Privacy & Security",
         path: "/financial-legal/privacy-security",

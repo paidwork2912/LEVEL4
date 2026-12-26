@@ -22,4 +22,6 @@ src/
 └── pages/shared/           # Reusable generic topic and not-found pages
 ```
 
-Feature-specific page components, data, and local styles live together. `App.jsx` connects feature pages to URLs; `components/` contains UI shared across routes.
+Feature-specific page components, data, and local styles live together. `App.jsx` connects feature pages to URLs; `components/` contains UI shared across routes. Runtime config is in `config/`, and API transport is in `services/api/`.
+
+See `../docs/architecture.md` for state ownership, naming, error handling, and API conventions.

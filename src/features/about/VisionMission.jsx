@@ -65,7 +65,7 @@ export default function VisionMission() {
           return <article className={`purpose-panel panel-${panel.color}${index % 2 ? " panel-reverse" : ""}`} key={panel.kind}>
             <div className="purpose-panel-copy">
               <span className="purpose-panel-index">{panel.index} <i /> {panel.label}</span>
-              <h2>Our {panel.kind}</h2>
+              <h2>{`Our ${panel.kind.toLowerCase()}`}</h2>
               <h3>{panel.item.title}</h3>
               <p>{panel.item.detail}</p>
               <button className="purpose-panel-toggle" type="button" aria-expanded={isExpanded} onClick={() => setExpanded(isExpanded ? null : index)}>{isExpanded ? "Close commitment" : "How we put this into practice"}<ChevronDown size={16} /></button>

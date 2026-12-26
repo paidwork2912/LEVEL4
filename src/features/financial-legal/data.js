@@ -1,6 +1,5 @@
 export const legalSections = [
   { id: "annual-reports", label: "Annual Reports", icon: "FileText" },
-  { id: "disclosures", label: "Financial Disclosures", icon: "BarChart3" },
   { id: "privacy-security", label: "Privacy & Security", icon: "ShieldCheck" },
   {
     id: "terms-accessibility",
@@ -28,29 +27,7 @@ export const annualReports = [
     size: "PDF · 1.9 MB",
   },
 ];
-export const disclosures = [
-  {
-    title: "Balance Sheet",
-    period: "Annual statement",
-    detail:
-      "Audited statement of assets and liabilities for the reporting year.",
-  },
-  {
-    title: "Income & Expenditure",
-    period: "Annual statement",
-    detail: "Summary of income and expenditure for the reporting year.",
-  },
-  {
-    title: "Audit & Governance",
-    period: "Regulatory disclosure",
-    detail: "Audit, governance and statutory information for members.",
-  },
-  {
-    title: "Interest Rate & Service Schedule",
-    period: "Current schedule",
-    detail: "Approved rates, applicable charges and service terms.",
-  },
-];
+
 export const legalContent = {
   "privacy-security": {
     title: "Privacy & Security",

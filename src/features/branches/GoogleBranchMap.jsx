@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ExternalLink, MapPin } from "lucide-react";
 import { branchSlug } from "./data";
 import { TranslateTree, translate, useLanguage } from "../../i18n/LanguageContext";
+import { appConfig } from "../../config/env";
 
 // Approximate area-centre coordinates; use branch addresses for exact directions.
 const areaCoordinates = {
@@ -18,7 +19,7 @@ const areaCoordinates = {
   sagaon: { lat: 17.02, lng: 74.1 },
 };
 
-const mapKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+const mapKey = appConfig.googleMapsApiKey;
 
 export default function GoogleBranchMap({ branches, active, onSelect }) {
   const { language } = useLanguage();

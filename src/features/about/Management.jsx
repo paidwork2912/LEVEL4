@@ -83,7 +83,8 @@ export default function Management() {
                     {language === "mr" ? person.roleMr : person.role}
                   </p>
                   <p className="board-profile-description">
-                    Supporting members through dependable service and daily operations.
+                    {language === "mr" ? person.Mrprofiledes : person.profileDes}
+
                   </p>
                   <div className="board-profile-foot">
                     <ShieldCheck size={14} /> Management team

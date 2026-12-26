@@ -128,7 +128,7 @@ export default function BoardOfDirectors() {
                     {language === "mr" ? person.roleMr : person.role}
                   </p>
                   <p className="board-profile-description">
-                    Serving members through responsible cooperative governance.
+{language === "mr" ? person.Mrprofiledes : person.profileDes}
                   </p>
                   <div className="board-profile-foot">
                     <ShieldCheck size={14} /> Board of Directors

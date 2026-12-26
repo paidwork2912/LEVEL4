@@ -14,7 +14,8 @@
   Star,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { alerts, schemes, rates, services, announcements } from "./data";
+import { createPortal } from "react-dom";
+import { alerts, schemes, services, announcements, table1, table2 } from "./data";
 import { TranslateTree } from "../../i18n/LanguageContext";
 import { useEffect, useRef, useState } from "react";
 import "./Home.css";
@@ -71,7 +72,7 @@ export default function Home({ introComplete }) {
   return (
     <TranslateTree>
       <main ref={homeRef} className="home-page">
-        {noticeOpen && (
+        {noticeOpen && createPortal(
           <div
             className="home-notice-backdrop"
             onMouseDown={(event) => {
@@ -97,7 +98,8 @@ export default function Home({ introComplete }) {
                 alt="Bajirao Patil Nagari Sahakari Patsanstha Mumbai notice"
               />
             </section>
-          </div>
+          </div>,
+          document.body,
         )}
         <div className="alert-strip" data-reveal>
           <div className="alert-inner">
@@ -183,12 +185,12 @@ export default function Home({ introComplete }) {
               <article className="festive-scheme-card festive-scheme-diwali">
                 <header className="festive-scheme-card-head">
                   <span className="festive-card-tag">Festive</span>
-                  <h3>Diplakshmi Deposit Scheme</h3>
-                  <p>Special Dussehra &amp; Diwali Offer</p>
+                  <h3>Dhanvarsha Thev Yojana </h3>
+                  <p>Newly Launched New Year Offer </p>
                 </header>
                 <div className="festive-scheme-card-body">
-                  <div className="festive-tenure"><small>Tenure</small><strong>For 222 Days</strong></div>
-                  <div className="festive-rate"><small>Interest Rate (p.a.)</small><strong>8.50%</strong></div>
+                  <div className="festive-tenure"><small>Tenure</small><strong>For 444 Days</strong></div>
+                  <div className="festive-rate"><small>Interest Rate (p.a.)</small><strong>9%</strong></div>
                   <div className="festive-validity"><CalendarDays size={13}/> Offer dates and current terms available at your branch</div>
                   <Link className="festive-cta festive-cta-red" to="/deposits/schemes/dip-lakshmi">View scheme details <ArrowRight size={15}/></Link>
                 </div>
@@ -229,27 +231,12 @@ export default function Home({ introComplete }) {
         </section>
         <section className="rates-section" data-reveal>
           <div className="rates-layout">
-            <div className="rates-copy">
-              <span className="eyebrow eyebrow-light">
-                <span className="eyebrow-dot" /> Plan your savings
-              </span>
-              <h2>Interest that helps your savings grow.</h2>
-              <p>
-                Compare indicative term deposit rates. Contact a branch to
-                confirm current rates, eligibility and scheme conditions.
-              </p>
-              <Link className="button button-gold" to="/deposits/term-deposits">
-                Explore deposit options <ArrowRight size={16} />
-              </Link>
-              <small className="rates-disclaimer">
-                Rates shown are sample placeholders for this frontend preview.
-              </small>
-            </div>
+            
             <div className="rate-card">
               <div className="rate-card-heading">
                 <div>
-                  <span>TERM DEPOSITS</span>
-                  <h3>Interest rate highlights</h3>
+                  <span>FIXED DEPOSITS</span>
+                  <h3>Jay Jawan Fixed Deposit Scheme </h3>
                 </div>
                 <span className="rate-icon">
                   <PiggyBank size={22} />
@@ -261,11 +248,10 @@ export default function Home({ introComplete }) {
                     <tr>
                       <th>Term</th>
                       <th>General</th>
-                      <th>Senior citizens</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {rates.map((r) => (
+                    {table1.map((r) => (
                       <tr key={r.tenure}>
                         <td>{r.tenure}</td>
                         <td>{r.general}</td>
@@ -284,6 +270,50 @@ export default function Home({ introComplete }) {
                 </Link>
               </div>
             </div>
+
+<div className="rate-card">
+              <div className="rate-card-heading">
+                <div>
+                  <span>MONTHLY DEPOSITS</span>
+                  <h3>Baal Vikas Deposit Scheme</h3>
+                </div>
+                <span className="rate-icon">
+                  <PiggyBank size={22} />
+                </span>
+              </div>
+              <div className="rates-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Monthly</th>
+                      <th>Duration</th>
+                      <th>Total Deposit</th>
+                      <th>Total Amount</th>
+
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {table2.map((r) => (
+                      <tr key={r.Monthly}>
+                        <td>{r.Monthly}</td>
+                        <td>{r.tenure}</td>
+                        <td>{r.totalDesposit}</td>
+                        <td>{r.totalVal}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div className="rate-card-foot">
+                <span>
+                  <span className="status-dot" /> Indicative rates
+                </span>
+                <Link to="/deposits/term-deposits">
+                  Rate details <ChevronRight size={15} />
+                </Link>
+              </div>
+            </div>
+
           </div>
         </section>
         <section className="section services-section" data-reveal>

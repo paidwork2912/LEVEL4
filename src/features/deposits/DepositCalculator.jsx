@@ -5,7 +5,7 @@ import { TranslateTree, useLanguage } from "../../i18n/LanguageContext";
 import "./DepositCalculator.css";
 
 const schemes = [
-  { id: "diplakshmi", name: "Diplakshmi Deposit Scheme", type: "fixed", rate: 8.5, term: 222, unit: "days", validity: "Offer: 21 Oct 2026 to 20 Nov 2026", tenureLocked: true },
+  { id: "dhanvarsha-thev-yojana", name: "Dhanvarsha Thev Yojana", type: "fixed", rate: 9, term: 444, unit: "days", validity: "444 days · 9% p.a.", tenureLocked: true },
   { id: "jay-jawan", name: "Jay Jawan Silver Jubilee Scheme", type: "fixed", rate: 9.5, term: 555, unit: "days", validity: "Scheme terms subject to branch confirmation", tenureLocked: true },
   { id: "monthly", name: "Special Monthly Deposit Scheme", type: "fixed", rate: 9, seniorRate: 9.5, term: 36, unit: "months", validity: "Valid till 31 Dec 2026", tenureLocked: true },
   { id: "fd", name: "Standard Fixed Deposit (FD)", type: "fd", rate: 8, validity: "Rates vary by selected tenure", tenureLocked: false },
@@ -143,10 +143,10 @@ export default function DepositCalculator() {
             <label className="deposit-calc-label" htmlFor="scheme-choice">Select a deposit scheme</label>
             <select id="scheme-choice" className="deposit-calc-select" value={schemeId} onChange={(event) => selectScheme(event.target.value)}>
               <optgroup label="Special deposit schemes">
-                {schemes.filter((item) => ["diplakshmi", "jay-jawan", "monthly"].includes(item.id)).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+                {schemes.filter((item) => ["dhanvarsha-thev-yojana", "jay-jawan", "monthly"].includes(item.id)).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
               </optgroup>
               <optgroup label="Other deposit schemes">
-                {schemes.filter((item) => !["diplakshmi", "jay-jawan", "monthly"].includes(item.id)).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+                {schemes.filter((item) => !["dhanvarsha-thev-yojana", "jay-jawan", "monthly"].includes(item.id)).map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
               </optgroup>
             </select>
 

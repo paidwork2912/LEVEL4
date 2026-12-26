@@ -85,34 +85,15 @@ export const enquiryTopics = [
 
 // Contact names, email addresses and response targets are illustrative placeholders. Confirm the approved grievance policy before publishing.
 export const escalationLevels = [
+  
   {
     level: "01",
-    title: "Branch Manager",
-    description:
-      "First point of contact for account, deposit, loan and branch service questions.",
-    contact: "Contact your servicing branch",
-    phone: "+91 90000 10001 (sample)",
-    email: "branch.manager@bajiraopatil.example",
-    response: "Suggested response target: 3 working days",
-  },
-  {
-    level: "02",
     title: "Head Office Nodal Officer",
     description:
       "Escalate if the branch response does not resolve your concern.",
     contact: "Administrative Head Office",
     phone: "9271204673 / 9271204675",
-    email: "nodal.officer@bajiraopatil.example",
+    email: "bpnspadmin@gmail.com",
     response: "Suggested response target: 7 working days",
-  },
-  {
-    level: "03",
-    title: "Designated External Authority",
-    description:
-      "If the matter remains unresolved, follow the applicable official grievance process for your concern.",
-    contact: "Use the current official regulator / authority directory",
-    phone: "Refer to current official listing",
-    email: "Refer to current official listing",
-    response: "Timelines depend on the applicable external process",
-  },
+  }
 ];

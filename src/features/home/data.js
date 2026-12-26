@@ -5,8 +5,8 @@ export const alerts = [
 export const schemes = [
   {
     icon: "✨",
-    title: "Dip Lakshmi Deposit",
-    detail: "A special term deposit designed to help your savings grow.",
+    title: "Dhanvarsha Thev Yojana",
+    detail: "A 444-day special term deposit at 9% p.a.",
     tag: "Featured",
   },
   {
@@ -23,11 +23,21 @@ export const schemes = [
   },
 ];
 // Sample placeholder values for the frontend preview. Confirm current rates before publishing.
-export const rates = [
-  { tenure: "46 to 90 days", general: "4.00%", senior: "4.50%" },
-  { tenure: "91 to 180 days", general: "5.00%", senior: "5.50%" },
-  { tenure: "181 days to 1 year", general: "6.50%", senior: "7.00%" },
-  { tenure: "1 to 2 years", general: "7.50%", senior: "8.00%" },
+export const table1 = [
+  { tenure: "46 to 90 days", general: "4.00%" },
+  { tenure: "91 to 180 days", general: "7.00%" },
+    { tenure: "1 to 2 years", general: "8.00%" },
+{ tenure: "2 to 3 years", general: "9.00%" },
+  { tenure: "3 to 5 years", general: "10.00%" },
+];
+
+export const table2 = [
+  { Monthly:"650" , tenure: "5 Years", totalDesposit: "39000/-", totalVal: "50000/-" },
+  { Monthly:"1300" , tenure: "5 Years", totalDesposit: "78000/-", totalVal: "100000/-" },
+  { Monthly:"2600" , tenure: "5 Years", totalDesposit: "156000/-", totalVal: "200000/-" },
+  { Monthly:"6500" , tenure: "5 Years", totalDesposit: "390000/-", totalVal: "500000/-" },
+  { Monthly:"13000" , tenure: "5 Years", totalDesposit: "780000/-", totalVal: "1000000/-" },
+ 
 ];
 export const services = [
   {
@@ -63,8 +73,8 @@ export const announcements = [
     label: "Schemes",
   },
   {
-    date: "Careers",
-    title: "Career opportunities and application notices will be posted here.",
-    label: "Coming soon",
+    date: "Branch services",
+    title: "Contact your branch for help with accounts, deposits and applications.",
+    label: "Member support",
   },
 ];

@@ -24,7 +24,7 @@ export default function BrandIntro({ onComplete }) {
     <div
       className={`brand-intro${leaving ? " is-leaving" : ""}`}
       role="status"
-      aria-label={language === "mr" ? "तुमचा विश्वास, आमचे कर्तव्य" : "Your trust, our duty"}
+      aria-label={language === "mr" ? "तुमचा विश्वास, आमचे कर्तव्य" : "Your Trust, Our Duty"}
     >
       <div className="brand-intro-content">
         <div className="brand-intro-mark">

@@ -16,7 +16,6 @@ import {
 import {
   legalSections,
   annualReports,
-  disclosures,
   legalContent,
 } from "./data";
 import { TranslateTree, translate, useLanguage } from "../../i18n/LanguageContext";
@@ -83,46 +82,7 @@ function LegalPanel({ section }) {
         </div>
       </TranslateTree>
     );
-  if (section === "disclosures")
-    return (
-      <TranslateTree>
-        <div className="legal-panel-content" id="disclosures">
-          <div className="legal-content-heading">
-            <span className="legal-content-icon">
-              <BarChart3 size={19} />
-            </span>
-            <div>
-              <span>MEMBER INFORMATION</span>
-              <h2>Financial disclosures</h2>
-              <p>Key financial statements and regulatory information.</p>
-            </div>
-          </div>
-          <div className="disclosure-list">
-            {disclosures.map((item, i) => (
-              <article key={item.title}>
-                <span className="disclosure-number">0{i + 1}</span>
-                <div>
-                  <small>{item.period}</small>
-                  <h3>{item.title}</h3>
-                  <p>{item.detail}</p>
-                </div>
-                <span className="disclosure-status">
-                  <Check size={13} /> Information hub
-                </span>
-              </article>
-            ))}
-          </div>
-          <div className="disclosure-callout">
-            <Info size={17} />
-            <p>
-              Audited figures, statutory filings and current regulatory
-              disclosures should be published only from verified society
-              records.
-            </p>
-          </div>
-        </div>
-      </TranslateTree>
-    );
+  
   const content = legalContent[section];
   const Icon =
     legalIcons[legalSections.find((item) => item.id === section)?.icon] || Info;

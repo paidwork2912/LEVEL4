@@ -58,19 +58,7 @@ export const loanProducts = [
     rate: "Indicative 12.5% p.a.",
     detail:
       "Business vintage, cash flows and supporting financial records are reviewed. Collateral or a guarantor may be required.",
-  },
-  {
-    id: "member",
-    category: "Member",
-    name: "Member Loan",
-    icon: "UsersRound",
-    summary: "Credit facilities for eligible society members.",
-    amount: "As per membership & policy",
-    tenure: "As approved",
-    rate: "Indicative 11.5% p.a.",
-    detail:
-      "Membership standing, share contribution, repayment history and guarantor requirements are considered.",
-  },
+  }
 ];
 
 export const eligibility = [
@@ -112,66 +100,6 @@ export const documents = [
 ];
 
 // Illustrative frontend values only. Replace with society-approved rates and charges before publication.
-export const loanRates = [
-  {
-    product: "Gold Loan",
-    rate: "10.00% – 12.00%",
-    basis: "Per annum, reducing / as approved",
-  },
-  {
-    product: "Home & Property Loan",
-    rate: "10.50% – 13.00%",
-    basis: "Per annum, subject to tenure",
-  },
-  {
-    product: "Vehicle Loan",
-    rate: "11.00% – 14.00%",
-    basis: "Per annum, subject to vehicle type",
-  },
-  {
-    product: "Member Loan",
-    rate: "11.50% – 14.00%",
-    basis: "Per annum, based on member eligibility",
-  },
-  {
-    product: "Personal Loan",
-    rate: "12.00% – 16.00%",
-    basis: "Per annum, based on repayment capacity",
-  },
-  {
-    product: "Business Loan",
-    rate: "12.50% – 16.00%",
-    basis: "Per annum, based on assessment",
-  },
-];
-
-export const loanCharges = [
-  {
-    charge: "Application / processing fee",
-    amount: "Up to 1.00% of sanctioned amount",
-    note: "As per approved product schedule",
-  },
-  {
-    charge: "Documentation / stamp duty",
-    amount: "At actuals",
-    note: "Applicable instruments and state duties",
-  },
-  {
-    charge: "Valuation / legal opinion",
-    amount: "At actuals",
-    note: "For secured property or other collateral",
-  },
-  {
-    charge: "Late payment / overdue charges",
-    amount: "As per loan agreement",
-    note: "Calculated on overdue amounts where applicable",
-  },
-  {
-    charge: "Foreclosure / prepayment",
-    amount: "As per product terms",
-    note: "Confirm applicable terms before repayment",
-  },
-];
 
 export const loanFaqs = [
   {
