@@ -22,7 +22,6 @@ import {
   loanProducts,
   eligibility,
   documents,
-  loanRates,
   loanFaqs,
 } from "../../features/loans/data";
 import { branches } from "../../features/branches/data";
